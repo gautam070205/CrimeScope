@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-red-500 hover:bg-red-600 text-white font-semibold rounded-lg transition-colors;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white font-semibold rounded-lg transition-colors border border-slate-600;
+  }
+
+  .card {
+    @apply bg-slate-800 rounded-lg p-6 border border-slate-700 shadow-lg;
+  }
+
+  .card-title {
+    @apply text-xl font-bold text-red-500 mb-4;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 bg-slate-700 border border-slate-600 rounded-lg text-slate-100 placeholder-slate-400 focus:outline-none focus:border-red-500 transition-colors;
+  }
+
+  .select-field {
+    @apply w-full px-4 py-2 bg-slate-700 border border-slate-600 rounded-lg text-slate-100 focus:outline-none focus:border-red-500 transition-colors;
+  }
+
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-semibold;
+  }
+
+  .badge-high {
+    @apply bg-red-600 text-white;
+  }
+
+  .badge-medium {
+    @apply bg-yellow-600 text-white;
+  }
+
+  .badge-low {
+    @apply bg-green-600 text-white;
+  }
+
+  .badge-open {
+    @apply bg-red-600 text-white;
+  }
+
+  .badge-investigating {
+    @apply bg-yellow-600 text-white;
+  }
+
+  .badge-closed {
+    @apply bg-green-600 text-white;
+  }
+
+  .table-row {
+    @apply border-b border-slate-700 hover:bg-slate-700 transition-colors;
+  }
+}
