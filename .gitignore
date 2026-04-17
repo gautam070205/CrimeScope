@@ -1,0 +1,80 @@
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging.local
+
+# Sensitive credentials
+*.pem
+*.key
+*.private
+.ssh/
+credentials.json
+secrets.json
+config.*.json
+database.*.json
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.mongodb
+dump/
+backup/
+.mongorc.js
+
+# API keys and tokens
+.api-keys
+.tokens
+.credentials
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Misc
+.cache/
+.parcel-cache
+.next
+out/
+.turbo
